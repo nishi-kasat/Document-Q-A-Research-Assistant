@@ -86,8 +86,8 @@ These three scores are combined into a weighted overall score (`0.4 * faithfulne
 ## Installation
 
 ```bash
-git clone https://github.com/nishi-kasat/Document-Q-A-Research-Assistant.git
-cd Document-Q-A-Research-Assistant
+git clone https://github.com/nishi-kasat/document-qa-research-assistant.git
+cd document-qa-research-assistant
 pip install -r requirements.txt
 cp .env.example .env   # optional: add GEMINI_API_KEY and/or OPENAI_API_KEY
 ```
